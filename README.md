@@ -1,0 +1,1 @@
+# this is virtualization from scratch without using an external library and with recycleing same div just changing it's data
